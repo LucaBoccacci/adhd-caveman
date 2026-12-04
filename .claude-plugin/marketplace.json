@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "adhd-caveman",
+  "description": "Stile di risposta personale di Luca per Claude Code.",
+  "owner": { "name": "Luca Boccacci" },
+  "plugins": [
+    {
+      "name": "adhd-caveman",
+      "description": "Advisor diretto + struttura i-have-adhd + compressione caveman.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
