@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node -e \"(async()=>{const root=process.env.CLAUDE_PLUGIN_ROOT||process.env.PLUGIN_ROOT||process.argv[1];if(root&&root.charCodeAt(0)!==36)await import(require('node:url').pathToFileURL(require('node:path').join(root,'hooks','always-on.mjs')).href)})().catch(()=>{})\" \"${CLAUDE_PLUGIN_ROOT}\"",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/always-on.sh\" || true",
             "timeout": 30,
             "statusMessage": "Carico adhd-caveman..."
           }

@@ -1,6 +1,6 @@
 {
   "name": "adhd-caveman",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Stile di risposta personale: advisor diretto + struttura i-have-adhd + compressione caveman. Sempre attivo via hook SessionStart.",
   "author": { "name": "Luca Boccacci" }
 }

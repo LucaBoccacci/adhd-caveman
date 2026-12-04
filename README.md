@@ -12,7 +12,7 @@ claude plugin marketplace add <utente-github>/adhd-caveman
 claude plugin install adhd-caveman@adhd-caveman
 ```
 
-Riavvia Claude Code. Le regole si caricano da sole a ogni sessione (richiede Node.js nel PATH).
+Riavvia Claude Code. Le regole si caricano da sole a ogni sessione.
 
 ## Aggiornare
 
