@@ -4,6 +4,7 @@ Stile di risposta personale per Claude Code:
 - **Advisor**: verità scomoda in prima riga, tag di confidenza `[Certain]`/`[Likely]`/`[Guessing]`.
 - **Struttura** da [i-have-adhd](https://github.com/ayghri/i-have-adhd): prossima azione per prima, passi numerati, stato ripetuto.
 - **Compressione** da [caveman](https://github.com/JuliusBrussee/caveman): frasi corte, payload verbatim, solo diff.
+- **Niente segni di scrittura AI** da [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 
 ## Installazione (su ogni macchina)
 
@@ -28,4 +29,4 @@ claude plugin marketplace update adhd-caveman
 
 ## Licenze
 
-MIT per questo repo. Vedi `NOTICE` per i progetti da cui deriva (MIT e Apache 2.0).
+MIT per questo repo, tranne la sezione 4 di SKILL.md (CC BY-SA 4.0). Vedi `NOTICE` per le fonti (MIT, Apache 2.0, CC BY-SA 4.0).
